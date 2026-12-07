@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JH Ståldesign</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOPBJÆLKE -->
+
+<div class="topbar">
+
+    <div class="topfordele">
+        <span><b class="flueben">✓</b> Dansk håndværk</span>
+        <span><b class="flueben">✓</b> Høj kvalitet</span>
+        <span><b class="flueben">✓</b> Unikke designs</span>
+    </div>
+
+    <div class="topkontakt">
+
+        <button class="skift-kunde" onclick="skiftKunde()">
+            Handler som:
+            <strong id="aktiv-kundetype">Privat</strong>
+            <span class="skift-pil">▾</span>
+        </button>
+
+        <a href="mailto:kontakt@jhstaaldesign.dk">
+            kontakt@jhstaaldesign.dk
+        </a>
+
+    </div>
+
+</div>
+
+
+    <!-- HEADER OG NAVIGATION -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="JH Ståldesign">
+        </a>
+
+        <nav class="navigation">
+
+            <ul class="menu">
+
+                <li class="dropdown">
+                    <a href="shop.html">Shop ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="shop.html">Shop</a>
+                        </li>
+                        <li>
+                            <a href="betingelser.html">
+                                Handelsbetingelser
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="kontakt.html">Kontakt</a>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Aktiviteter ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="kurser.html">Kurser</a>
+                        </li>
+                        <li>
+                            <a href="teambuilding.html">Teambuilding</a>
+                        </li>
+                        <li>
+                            <a href="overnatning.html">Overnatning</a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="specialopgaver.html">Specialopgaver</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+       <div class="kurv">
+    <span>0,00 DKK</span>
+
+    <svg class="kurv-ikon" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor"
+         stroke-width="1.5" stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M2 3h3l3 13h12l2-10H6"/>
+        <circle cx="9" cy="21" r="1.5"/>
+        <circle cx="19" cy="21" r="1.5"/>
+    </svg>
+</div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO BANNER -->
+
+        <section class="hero">
+            <img src="hero.png" alt="Dansk håndværk hos JH Ståldesign">
+        </section>
+
+
+        <!-- POPULÆRE PRODUKTER -->
+
+        <section class="populaere-produkter">
+
+            <div class="sektion-titel">
+                <h2>Populære produkter</h2>
+            </div>
+
+
+            <!-- POPULÆRE PRODUKTER - PRIVAT -->
+
+            <div class="produkt-grid privat-produkter">
+
+                <article class="produkt">
+                    <img src="gavesten.jpg.webp" alt="Stengave">
+                    <h3>Stengave</h3>
+                    <p>fra 595,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+                <article class="produkt">
+                    <img src="Hjerte.jpg.webp" alt="Julehjerte">
+                    <h3>Julehjerte</h3>
+                    <p>155,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+                <article class="produkt">
+                    <img src="Due.jpg.webp" alt="Duesilhuet">
+                    <h3>Duesilhuet</h3>
+                    <p>fra 125,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+            </div>
+
+
+            <!-- POPULÆRE PRODUKTER - ERHVERV -->
+
+            <div class="produkt-grid erhverv-produkter">
+
+                <article class="produkt">
+                    <img src="Kræmmerhus.png" alt="Kræmmerhus">
+                    <h3>Kræmmerhus</h3>
+                    <p>fra 2.795,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+                <article class="produkt">
+                    <img src="standerlampe.png" alt="Standerlampe">
+                    <h3>Standerlampe</h3>
+                    <p>2.995,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+                <article class="produkt">
+                    <img src="bænke.png" alt="Bordbænkesæt">
+                    <h3>Bordbænkesæt</h3>
+                    <p>fra 6.595,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ANDRE KIGGEDE PÅ DETTE - PRIVAT -->
+
+        <section class="andre-produkter privat-produkter">
+
+            <div class="sektion-titel">
+                <h2>Andre kiggede på dette</h2>
+            </div>
+
+            <div class="produkt-grid">
+
+                <article class="produkt">
+                    <img src="Kyllinger.jpg.webp" alt="Kyllinger">
+                    <h3>Kyllinger</h3>
+                    <p>145,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+                <article class="produkt">
+                    <img src="Raabuk.jpg.webp" alt="Råbuk">
+                    <h3>Råbuk</h3>
+                    <p>1.495,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+                <article class="produkt">
+                    <img src="Have hjerter.png" alt="Havehjerter">
+                    <h3>Havehjerter</h3>
+                    <p>fra 75,-</p>
+                    <a href="shop.html" class="koeb-knap">Køb her</a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+       <!-- ANDRE PRODUKTER VI LAVER - ERHVERV -->
+
+<section class="andre-produkter erhverv-produkter">
+
+    <h2>Andre produkter vi laver</h2>
+
+    <div class="erhverv-liste">
+
+        <ul>
+            <li>Newyorker væg</li>
+            <li>Plantekasser</li>
+            <li>Kunstværker</li>
+        </ul>
+
+        <ul>
+            <li>Grille og bålfade</li>
+            <li>Belysning</li>
+            <li>Dyr i naturlige størrelser</li>
+        </ul>
+
+        <ul>
+            <li>Aflæggerborde</li>
+            <li>Gelændere</li>
+            <li>Hegn og havelåger</li>
+        </ul>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+    <!-- POP-UP MED KUNDEVALG -->
+
+    <dialog id="kundevalg" class="kundevalg">
+
+        <img src="logo.png" alt="JH Ståldesign">
+
+        <h1>Hvem handler du som?</h1>
+
+        <p>
+            Vælg, om du handler som privatkunde eller erhvervskunde,
+            så vi kan vise dig de mest relevante produkter.
+        </p>
+
+        <div class="kundeknapper">
+
+            <button onclick="vaelgKunde('privat')">
+                Privat
+            </button>
+
+            <button onclick="vaelgKunde('erhverv')">
+                Erhverv
+            </button>
+
+        </div>
+
+        <small>
+            Du kan altid ændre dit valg øverst på hjemmesiden.
+        </small>
+
+    </dialog>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

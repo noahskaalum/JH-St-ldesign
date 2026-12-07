@@ -1,0 +1,498 @@
+
+/* Grundindstillinger */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --groen: #829287;
+    --moerk-groen: #48574e;
+    --hvid: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--hvid);
+    color: var(--moerk-groen);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* Topbjælke */
+
+.topbar {
+    background-color: var(--moerk-groen);
+    color: var(--hvid);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+    font-size: 12px;
+}
+
+.fordele {
+    display: flex;
+    gap: 30px;
+}
+
+.topkontakt a:hover {
+    text-decoration: underline;
+}
+
+
+/* Navigation */
+
+header {
+    background-color: var(--groen);
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    gap: 30px;
+    min-height: 100px;
+}
+
+.logo img {
+    width: 160px;
+    height: auto;
+    display: block;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+}
+
+.menu > li > a,
+.menu > li > button {
+    color: var(--hvid);
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: none;
+    border: none;
+    padding: 15px 0;
+    display: block;
+}
+
+.menu > li > a:hover,
+.menu > li > button:hover {
+    opacity: 0.75;
+}
+
+
+/* Dropdown-menu */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    background-color: var(--groen);
+    list-style: none;
+    z-index: 100;
+    box-shadow: 0 5px 10px #00000020;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 15px 20px;
+    color: var(--hvid);
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.dropdown-menu a:hover {
+    background-color: var(--moerk-groen);
+}
+
+
+/* Indkøbskurv */
+
+.kurv {
+    color: var(--hvid);
+    font-size: 13px;
+    white-space: nowrap;
+}
+/* Hero-banner */
+
+.hero {
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+/* Privat- og erhvervsvalg */
+
+.kundevalg {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 90%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow: auto;
+    padding: 45px;
+    background-color: var(--groen);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.kundevalg::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+.kundevalg img {
+    width: 200px;
+    margin-bottom: 30px;
+}
+
+.kundevalg h1 {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.kundeknapper {
+    display: flex;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.kundeknapper button {
+    flex: 1;
+    background-color: var(--moerk-groen);
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 35px 20px;
+    transition: 0.3s;
+}
+
+.kundeknapper button:hover {
+    background-color: var(--groen);
+    border-color: white;
+}
+
+.kundeknapper h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.kundeknapper p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.kundevalg small {
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .kundeknapper {
+        flex-direction: column;
+    }
+
+    .kundevalg {
+        padding: 25px;
+    }
+}
+
+/* Sektionstitler */
+
+.sektion-titel {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 45px 0;
+    background-color: white;
+}
+
+.sektion-titel::before,
+.sektion-titel::after {
+    content: "";
+    flex: 1;
+    height: 3px;
+    background-color: var(--groen);
+    border-radius: 3px;
+}
+
+.sektion-titel h2 {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+/* Produktvisning */
+
+.produkt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    padding: 30px 6%;
+    background-color: var(--groen);
+}
+
+.produkt {
+    text-align: center;
+    color: white;
+}
+
+.produkt img {
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.produkt h3 {
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 12px 0;
+}
+
+.produkt p {
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.koeb-knap {
+    display: inline-block;
+    background-color: var(--moerk-groen);
+    color: white;
+    padding: 13px 35px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.koeb-knap:hover {
+    background-color: #354139;
+}
+
+
+/* Erhvervsbilleder i lodret format */
+
+.erhverv-produkter .produkt img {
+    aspect-ratio: 3 / 5;
+}
+
+
+/* Vis produkter efter kundetype */
+
+.erhverv-produkter {
+    display: none;
+}
+
+body[data-kundetype="erhverv"] .privat-produkter {
+    display: none;
+}
+
+body[data-kundetype="erhverv"] .erhverv-produkter {
+    display: grid;
+}
+
+
+/* Mobiltilpasning */
+
+@media (max-width: 700px) {
+    .produkt-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .sektion-titel {
+        gap: 15px;
+    }
+
+    .sektion-titel h2 {
+        font-size: 17px;
+    }
+}
+.skift-kunde {
+    background-color: var(--groen);
+    color: white;
+    border: 1px solid #ffffff50;
+    border-radius: 20px;
+    padding: 6px 15px;
+    margin-right: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.skift-kunde:hover {
+    background-color: #9baa9f;
+}
+
+.skift-pil {
+    margin-left: 8px;
+}
+
+.topkontakt {
+    display: flex;
+    align-items: center;
+}
+/* Andre kiggede på dette */
+
+.andre-produkter {
+    margin-top: 80px;
+}
+/* Andre produkter vi laver - Erhverv */
+
+body[data-kundetype="erhverv"] .andre-produkter.erhverv-produkter {
+    display: block;
+}
+
+.andre-produkter.erhverv-produkter {
+    background-color: white;
+    color: #48574e;
+    margin-top: 0;
+    padding: 40px 6%;
+}
+
+.andre-produkter.erhverv-produkter h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 22px;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+}
+
+.erhverv-liste {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.erhverv-liste ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.erhverv-liste li {
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+/* Mobiltilpasning */
+
+@media (max-width: 700px) {
+    .erhverv-liste {
+        grid-template-columns: 1fr;
+        gap: 0;
+        text-align: center;
+    }
+}
+/* Rettelse af header og navigation */
+
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #829287;
+    padding: 20px 6%;
+    gap: 30px;
+}
+
+.header .logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+.header .navigation {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+.header .menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.header .kurv {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    color: white;
+}
+/* Grønne flueben */
+
+.topfordele {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.flueben {
+    color: #65d67d;
+    font-size: 19px;
+    margin-right: 5px;
+}
+
+/* Indkøbsvogn */
+
+.kurv-ikon {
+    width: 30px;
+    height: 30px;
+    color: white;
+}
